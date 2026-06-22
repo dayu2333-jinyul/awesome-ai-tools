@@ -72,6 +72,7 @@
 | **DALL·E 3** | 文字理解最强，复杂场景精准还原 | ✅ | $20/月 | ⭐4.5 | [查看](https://aitoolnavs.com/tools/dall-e) |
 | **Leonardo AI** | 游戏开发/概念设计首选，可训练自有模型 | ✅ | $12/月 | ⭐4.5 | [查看](https://aitoolnavs.com/tools/leonardo-ai) |
 | **Runway** | 完整AI视觉创作平台，含视频生成 | ✅ | $15/月 | ⭐4.5 | [查看](https://aitoolnavs.com/tools/runway) |
+| **ImagineClip** | 从提示词、图片和效果生成头像短片、风格化场景和社交视频 | ✅ | 免费 / 付费 | ⭐4.5 | [查看](https://imagineclip.com) |
 | **Adobe Firefly** | 版权安全+Adobe 全家桶集成 | ✅ | $5/月 | ⭐4.0 | [查看](https://aitoolnavs.com/tools/adobe-firefly) |
 
 ---
