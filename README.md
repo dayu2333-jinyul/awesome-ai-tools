@@ -73,6 +73,7 @@
 | **Leonardo AI** | 游戏开发/概念设计首选，可训练自有模型 | ✅ | $12/月 | ⭐4.5 | [查看](https://aitoolnavs.com/tools/leonardo-ai) |
 | **Runway** | 完整AI视觉创作平台，含视频生成 | ✅ | $15/月 | ⭐4.5 | [查看](https://aitoolnavs.com/tools/runway) |
 | **Adobe Firefly** | 版权安全+Adobe 全家桶集成 | ✅ | $5/月 | ⭐4.0 | [查看](https://aitoolnavs.com/tools/adobe-firefly) |
+| **Emu** | 在线生成 GPT Image 2 / Nano Banana Pro，登录即用 | ✅ | 免费 | ⭐4.5 | [查看](https://image.tinchak0207.xyz) |
 
 ---
 
